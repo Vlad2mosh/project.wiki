@@ -130,15 +130,6 @@
 | **Item closed** | Закрытая задача → статус `Done` |
 | **Pull request merged** | Связанная задача → статус `Done` |
 
-### Кастомные Workflows
-
-| Правило | Что делает |
-|---|---|
-| **When status changes to Done → set field "Completed date"** | При переходе в Done заполняется дата завершения |
-| **When item is added → assign to Vlad2mosh** | Новая задача автоматически назначается на PO |
-
-> Настроены во вкладке **Workflows** проекта.
-
 ---
 
 ## 9. Инструменты команды
