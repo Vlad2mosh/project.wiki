@@ -14,3 +14,7 @@
 
 - [Team](Team) — команда проекта, RACI-матрица, должностные инструкции
 - [Development](Development) — процесс разработки, Scrum, Kanban, DoD
+- [Requirements](Requirements) — функциональные требования и use cases
+- [Non-functional-requirements](Non-functional-requirements) — нефункциональные требования
+- [Architecture](Architecture) — HLD-диаграмма
+- [WBS](WBS) — структурная декомпозиция
