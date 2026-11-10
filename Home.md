@@ -18,3 +18,4 @@
 - [Non-functional-requirements](Non-functional-requirements) — нефункциональные требования
 - [Architecture](Architecture) — HLD-диаграмма
 - [WBS](WBS) — структурная декомпозиция
+- [Estimation](Estimation) — оценка задач и расписание
