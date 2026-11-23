@@ -1,3 +1,5 @@
+[Открыть бюджет CarPick в Google Таблицах](https://docs.google.com/spreadsheets/d/1V5AZDMshufAceulZKSaSHh8SbdwZsTGcfzp-P1s5yQw/edit?usp=sharing)
+
 ## Бюджет CarPick
 
 Оценки десяти задач взяты из поля Estimate в GitHub Projects. На каждую задачу назначена одна роль. Стоимость задачи равна оценке в часах, умноженной на часовую ставку. Ставки и поступления заданы для учебного сценария.
